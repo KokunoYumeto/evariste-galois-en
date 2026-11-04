@@ -1,49 +1,43 @@
-# Évariste Galois — Mathematical Works (1897): Source-Faithful English Translation and GPT-Annotated Edition
+# Évariste Galois, *Mathematical Works* (1897) in English: translation and annotated edition
 
-## Read the edition
+An English translation of Évariste Galois's *Œuvres mathématiques* in the 1897 edition (Paris, Gauthier-Villars, with
+an introduction by Émile Picard), complete: the front matter, Picard's introduction, all of Galois's memoirs, notes and
+fragments in the edition and his letter to Auguste Chevalier, with their formulas, notes, figures and contents. It comes in two readers: a
+direct translation, and the same translation with modern critical notes.
 
-- [Open the source-faithful English translation](reader/00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf) · [Zenodo preview](https://zenodo.org/records/21935485/preview/00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf) · [download](https://zenodo.org/records/21935485/files/00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf?download=1)
-- [Open the GPT-annotated English edition](reader/01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf) · [Zenodo preview](https://zenodo.org/records/21935485/preview/01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf) · [download](https://zenodo.org/records/21935485/files/01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf?download=1)
+## How it was made
 
-Both PDFs are part of the same English release: exact DOI [`10.5281/zenodo.21935485`](https://doi.org/10.5281/zenodo.21935485), version `2026-08-14 en-r3`, Git tag `v2026.08.14-en-r3`. They do not have separate DOIs.
+The English text is AI-translated by OpenAI GPT-5.6 Sol (Ultra mode) from the French text of the 1897 edition, as
+transcribed in [evariste-galois-fr](https://github.com/KokunoYumeto/evariste-galois-fr), and aligned with it in 587
+segments. The critical notes come from research and mathematical checks by OpenAI GPT-5.6 Sol (Pro mode); GPT-5.6 Sol
+(Ultra mode) integrated them and ran the checks of the release: source replay, model checks of meaning and formulas,
+deterministic rebuilds, PDF structure checks and an inspection of every rendered page.
 
-- Stable English concept DOI: [`10.5281/zenodo.21924301`](https://doi.org/10.5281/zenodo.21924301)
-- French source-language concept DOI: [`10.5281/zenodo.21923856`](https://doi.org/10.5281/zenodo.21923856)
-- Global project record: [`10.5281/zenodo.20393488`](https://doi.org/10.5281/zenodo.20393488)
-- Preserved annotated predecessor: [`10.5281/zenodo.21926209`](https://doi.org/10.5281/zenodo.21926209)
-- Repository: [`KokunoYumeto/evariste-galois-en`](https://github.com/KokunoYumeto/evariste-galois-en)
+## Status
 
-## Which reader should I choose?
+The translation is complete. Errors may remain.
 
-The **source-faithful English translation** is the uncluttered reading edition. It translates the historical source directly and retains the source-era editorial material and footnotes, but omits modern GPT annotations, correction boxes, editorial IDs, and marker glyphs. A historically defective claim remains translated as printed; it is not silently repaired.
+## Contents
 
-The **GPT-annotated English edition** uses the same translated corpus and adds the modern critical layer: readable corrections, mathematical qualifications, counterexamples, witness differences, and evidence-linked editorial notes.
+- [Direct translation (PDF)](reader/00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf): the 1897 edition in English with its
+  own editorial matter and footnotes, without modern notes. A claim that is wrong in the source is translated as
+  printed.
+- [Annotated edition (PDF)](reader/01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf): the same translation with corrections,
+  mathematical qualifications, counterexamples, differences between witnesses and notes linked to the evidence.
+- [source/english](source/english): the LaTeX sources, one file per work (`tex/works/`), with the figures and the
+  style guide; [source/critical_baseline](source/critical_baseline): the records of printing and source errors and of
+  witness variants.
+- [build](build/README.md): the scripts that build and check the two readers; [evidence](evidence): alignment, source
+  identity and checks.
 
-Both readers cover the complete substantive contents of the 1897 Gauthier-Villars edition, organized as W01–W11 and mapped through 587 aligned English segments. The translated scope includes the front matter, Émile Picard's Introduction, every collected work and fragment, formulas, historical notes, contents, figures, colophon, and intentional page topology.
+## Sources and credits
 
-## Roles and attribution
+- Évariste Galois, *Œuvres mathématiques*, with an introduction by Émile Picard, Paris, Gauthier-Villars, 1897.
+- The French transcription: [evariste-galois-fr](https://github.com/KokunoYumeto/evariste-galois-fr).
 
-- Historical author: **Évariste Galois**.
-- Historical Introduction: **Émile Picard**.
-- Edition identity and maintenance: **Manuscript Typesetting Project**.
-- Post-P13 research and mathematical certificates: **OpenAI GPT-5.6 Sol, Pro mode**, where identified in the evidence.
-- English translation, source-faithful projection, critical integration, DOI release engineering, and independent QA: **OpenAI GPT-5.6 Sol, Ultra mode**, where identified in the evidence.
+## Rights
 
-No human translator is asserted. Model names describe production roles; they are not presented as natural-person authors or rightsholders.
-
-## DOI relations
-
-The DataCite intent is English **IsTranslationOf** French, French **HasTranslation** English, and English **IsPartOf** the global project. Zenodo currently represents the translation direction with the honest fallback English `isDerivedFrom` French and French `isSourceOf` English. The exact relation directions are preserved in [`evidence/DATACITE_RELATIONS.json`](evidence/DATACITE_RELATIONS.json). Zenodo's version lineage relates this exact English release to the stable English concept DOI.
-
-## Zenodo files
-
-1. `00_GALOIS_1897_EN_SOURCE_FAITHFUL_READER.pdf` — direct English translation without modern annotations.
-2. `01_GALOIS_1897_EN_GPT_ANNOTATED_READER.pdf` — the same translation with the human-readable critical apparatus.
-3. `02_GALOIS_1897_EN_EDITABLE_SOURCES.zip` — LaTeX, figures, metadata, and deterministic build inputs.
-4. `03_GALOIS_1897_EN_EVIDENCE_AND_PROVENANCE.zip` — alignment, source authority, critical evidence, QA, and provenance.
-5. `04_GALOIS_1897_EN_SHA256_MANIFEST.txt` — exact byte counts and SHA-256 values.
-6. `OTHER_TRANSLATIONS.zip` — the complete current public French release as a convenience mirror; it does not alter this record's English identity.
-
-Release closure uses source replay, model/agent semantic and formula checks, deterministic fresh builds, PDF structure checks, actual all-page rendered inspection, archive validation, hashes, and public download replay. Human review is not a release gate.
-
-This is an open-access mixed-rights aggregate, not an unconditional CC0 deposit. Project-owned translation, editorial apparatus, typesetting, metadata, scripts, manifests, and QA are dedicated under CC0 1.0 only to the extent owned by the Manuscript Typesetting Project. Third-party scans, catalogue metadata, witness artifacts, and the French sibling package retain their source-specific status. See [`RIGHTS_AND_LICENSING.md`](RIGHTS_AND_LICENSING.md) for the per-file rules.
+The 1897 text is in the public domain. To the extent that the project holds rights in the AI-produced translation,
+notes, typesetting and metadata, they are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); scans, catalogue records and other third-party
+material keep their own status. See [RIGHTS_AND_LICENSING.md](RIGHTS_AND_LICENSING.md) and [LICENSE](LICENSE).

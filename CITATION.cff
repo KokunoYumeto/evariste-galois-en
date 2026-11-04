@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "Please cite the exact English release DOI for reproducibility, or the concept DOI for the maintained English edition family. Both reader PDFs belong to the same release."
+message: "Cite the work of Galois and this English edition with its version. Both reader PDFs belong to the same release."
 title: "Source and build repository for Évariste Galois — Mathematical Works (1897): Source-Faithful English Translation and GPT-Annotated Edition"
 type: software
 authors:
   - name: "Manuscript Typesetting Project"
   - name: "OpenAI GPT-5.6 Sol (Ultra mode)"
-doi: "10.5281/zenodo.21935485"
-url: "https://doi.org/10.5281/zenodo.21935485"
+url: "https://github.com/KokunoYumeto/evariste-galois-en"
 repository-code: "https://github.com/KokunoYumeto/evariste-galois-en"
 version: "2026-08-14 en-r3"
 date-released: "2026-08-14"
@@ -23,7 +22,6 @@ preferred-citation:
     - name: "OpenAI GPT-5.6 Sol (Ultra mode)"
   languages:
     - "en"
-  doi: "10.5281/zenodo.21935485"
   version: "2026-08-14 en-r3"
   year: 2026
-  url: "https://doi.org/10.5281/zenodo.21935485"
+  url: "https://github.com/KokunoYumeto/evariste-galois-en"
