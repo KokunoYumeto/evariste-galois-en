@@ -1,5 +1,7 @@
 # Galois English R3 two-reader builder
 
+The two readers in `reader/` are built from the masters `source/english/GAL1897_EN_MODERN_READER.tex` (with the critical notes) and `source/english_direct/GAL1897_EN_SOURCE_FAITHFUL_READER.tex` (the direct translation) with `latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error`, run in the master's folder with `SOURCE_DATE_EPOCH=1796860800` and `TZ=UTC`. The release builder described below made the release of 14 August 2026.
+
 This isolated R3 tooling has no Git, network, publication, deletion, cleanup,
 or credential code path. It refuses reused build/output directories.
 

@@ -7,10 +7,10 @@ direct translation, and the same translation with modern critical notes.
 
 ## How it was made
 
-The English text is AI-translated by OpenAI GPT-5.6 Sol (Ultra mode) from the French text of the 1897 edition, as
+The English text is AI-translated by OpenAI GPT-5.6 Sol at reasoning effort ultra from the French text of the 1897 edition, as
 transcribed in [evariste-galois-fr](https://github.com/KokunoYumeto/evariste-galois-fr), and aligned with it in 587
 segments. The critical notes come from research and mathematical checks by OpenAI GPT-5.6 Sol (Pro mode); GPT-5.6 Sol
-(Ultra mode) integrated them and ran the checks of the release: source replay, model checks of meaning and formulas,
+at reasoning effort ultra integrated them and ran the checks of the release: source replay, model checks of meaning and formulas,
 deterministic rebuilds, PDF structure checks and an inspection of every rendered page.
 
 ## Status
