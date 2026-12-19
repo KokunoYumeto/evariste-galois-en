@@ -15,7 +15,7 @@ deterministic rebuilds, PDF structure checks and an inspection of every rendered
 
 ## Status
 
-The translation is complete. Errors may remain.
+The [portrait credits and publisher’s motto](evidence/PORTRAIT_AND_MOTTO.md) can be read by comparison with two other copies of the 1897 edition. The origin of the second portrait image on PDF page 21 remains uncertain. Both images are retained.
 
 ## Contents
 
