@@ -1,0 +1,80 @@
+text	page of the print	before	after	reason
+fr	v	M. Paul Dupuy	M.~Paul Dupuy	set
+en	v	enter the fourth form	enter the fourth class	quatrième is counted from the top
+en	vi	that are plainly applications of a general theory	that are plainly nothing but applications of a general theory	ne ... que left out
+fr, en	vi, vii, viii, ix	no space where the page begins (for example ``quedes'')	space	fault of our setting
+en	vii	left vivid memories	has left memories behind	vivid is not in the original
+en	ix	The theorem concerning inversion of the parameter and argument	The theorem on the interchange of parameter and argument	term: Abel's interchange of parameter and argument
+fr, en	1	heading of the page left out	Œuvres mathématiques d'Évariste Galois. I. Articles publiés par Galois	as in the print
+fr	2	immédialement	immédiatement	our error; print: immédiatement
+en	2	expressed by the following theorem.	expressed by the following theorem:	colon of the original
+en	3	this is therefore the quadratic equation that gives	this is therefore still the quadratic equation that gives	toujours left out
+fr	4	\ddots ; (first display)	\ddots , (first display)	sign after the display
+en	5	reversing its period. If one root of an equation is $x=A$, it must	reversing its period; we see that, if one root of an equation is $x=A$, it must	on voit que left out
+fr, en	8	mark of the misprint behind the formula	mark behind $x=3-$	place of the misprint
+fr	9	f (italic)	f (upright), as in the print, on the whole page	form of the sign
+fr, en	9, 11, 13, 15, 33, 51	page number of the print not in the margin	page number	added
+en	10	Accordingly, let $(x,y,z)$ be a point of the curve. The normal plane at this point has equation	This being granted, let $(x,y,z)$ be a point of the curve; it is known that the normal plane at this point has the equation	on sait que left out
+en	12	For the equation of degree $p+1$ that gives the various moduli of the functions transformed with respect to the number $p$ to be solvable by radicals, \emph{one of two things is necessary}: either one of the roots must be known rationally, or all the roots must be rational functions of one another.	For the equation of degree $p+1$ that gives the various moduli of the functions transformed with respect to the number $p$ to be solvable by radicals, \emph{it is necessary} that one of two things hold: either one of the roots is known rationally, or all the roots are rational functions of one another.	the original stresses only: il faut
+fr, en	13	second formula not marked	marked as a misprint	the formula contradicts the text; the same in 1846
+fr	15	p. 438 (note)	p. 428	our error; the 1846 printing has 428 too
+en	15	p. 438 (note)	p. 428	as in the corrected original
+fr	17	E. G. at the end of note 2	(out)	printer's sheet mark
+fr	17	(mod p) in the sentence on Fx	(mod. p)	as in the print
+en	17	are integral functions, whenever	are rational integral functions, whenever	fonctions entières; distinct from the fonctions intégrales of the letter
+fr	19	n'avons besoin pour cela, que	n'avons besoin pour cela que	comma not in the print
+en	20	represent by $i$, a root of this equation	represent by $i$, the root of this equation	la racine
+en	22	It follows that, under these circumstances	One notes that, under these circumstances	on remarque que
+fr	26	long-temps sur	longtemps sur	hyphen of the line end
+en	29	The substitutions that do not interchange $0$ and $\infty$ will be of the form	The substitutions that leave $0$ and $\infty$ in their places will be of the form	error of meaning: ne font pas changer de place
+fr	31	d'irrationalité	d'irrationnalité	as in the print
+en	32	But I have no time, and	But I do not have the time, and	je n'ai pas le temps
+fr	33	E. G. at the end of the notes	(out)	printer's sheet mark
+fr	34	faut, suffit (italic)	faut, suffit upright within the italics	as in the print
+en	34	More generally, one may agree	There is more: one may agree	il y a plus
+en	35	Since the original arrangement of the letters has no effect in the questions concerning the groups that we shall consider, the substitutions must be the same whatever the permutation	Since it is always a matter of questions in which the original arrangement of the letters has no influence on the groups that we shall consider, one must have the same substitutions, whatever the permutation	always (toujours) left out; closer to the original
+fr	35	$\frac{x^n-1}{x-1}=0,$	$\frac{x^n-1}{x-1}=0.$, marked as a misprint	the print has a full stop, 1846 a comma
+fr	36	dans celle fonction	dans cette fonction	no misprint: the print has cette
+en	36	permuting the roots in that function	permuting the roots in this function	no misprint: the print has cette
+en	36	It is symmetric in $b,c,d,\ldots$ and can therefore be written as a function of $a$.	which is symmetric in $b,c,d,\ldots$ and can therefore be written as a function of $a$.	the sentence runs on
+en	38	that is rationally determinate is invariant	that is rationally determinable is invariant	déterminable
+en	38	are rationally determinate	are rationally determinable	déterminables
+en	39	is rationally determinate and	is rationally determinable and	déterminable
+fr	40	étant d'autres valeurs de r; étant les diverses valeurs de r (upright, note)	italic	as in the print
+en	40	adjoins to a given equation a root $r$ of an irreducible	adjoins to a given equation the root $r$ of an irreducible	la racine r, as quoted in the note
+en	40	``There is something to complete in this proof. I do not have time.''	``There is something to complete in this proof. I do not have the time.''	je n'ai pas le temps
+en	40	before going to the field	before going to the dueling ground	sur le terrain
+fr	41	lemme I (first time)	lemme 1	as in the print
+fr	41	toutes (italic, theorem III)	toutes upright within the italics	as in the print
+fr	42	original wording of the theorem in the note (upright)	italic	as in the print
+fr	42	proprieté	propriété	no misprint: the print has propriété
+fr	42	numérique (italic, proposition IV)	numérique upright within the italics	as in the print
+en	42	property	property	no misprint: the print has propriété
+en	42	Under what condition is an equation solvable by	In what case is an equation solvable by	dans quel cas
+en	43	the simple radicals whose individual adjunction diminishes the group of the equation.	the simple radicals that are such that the knowledge of each of them diminishes the group of the equation.	la connaissance de chacun d'eux
+fr	44	\theta_p=\theta_0 (display)	\theta_p=\theta_1 (in the line), marked as a misprint	silently changed by us
+en	44	will thereby be known.	will now be known.	actuellement
+en	44	\theta_p=\theta_0	\theta_p=\theta_1, marked as a misprint	as in the corrected original
+fr	46	table (G)	commas at the ends of all rows	checked
+fr	47	f(m)=am+b	f(m)=am+b,	comma of the print
+fr, en	47, 48	rows of dots of another length	rows of dots as in the print	as in the print
+en	48	the \emph{actual} group of the equation	the \emph{present} group of the equation	le groupe actuel
+fr	49	$x_{k},x_{f(k)}$	$x_{k}$, $x_{fk}$	as in the print
+fr	49	E. G. at the foot	(out)	printer's sheet mark
+en	51-59	connected letters (16 times)	associated letters	the same term as in the letter (p. 29): lettres conjointes
+fr	53	a_{k_1,k_1,k_3,...}	a_{k_1,k_3,k_3,...} (misprint of the print, now read rightly)	read on the sharp copy
+fr	54	label (a) upright	label (a) italic	as in the print
+en	54	The same will hold for the rows, which can	The same will hold for the lines, which can	the original has lignes, meant are the vertical ones
+fr	56	no sign after the second display	comma	as in the print
+en	56	and seek the subgroups of this group that can have	and seek the divisors of this group that can have	Galois's word: diviseurs
+en	56	What, first, is the total number of linear substitutions? It is clear that not	What, to begin with, is the total number of linear substitutions? First, it is clear that not	premièrement left out
+fr	57	label (m')	italic	as in the print
+en	57	in which $a_{0,0}$ does not move.	in which the letter $a_{0,0}$ does not vary.	ne varie pas
+en	57	all letters except $a_{0,0}$ move. For	all letters except $a_{0,0}$ vary. For	varient
+fr, en	57	\emph{en substituant $p$ à l'indice $k_2$} not marked	marked as doubtful	no clear sense; the same in 1846
+fr	58	(\mod p)	(mod p)	set
+en	58	It remains to find the subgroups of this group having the property required for solvability by radicals.	It remains to seek the divisors of this group that can have the property of being solvable by radicals.	qui peuvent jouir de la propriété
+en	58	substitution all letters except $a_{0,0}$ move.	substitution all letters except $a_{0,0}$ vary.	varient
+en	59	when a subgroup containing substitutions of order $p$ can belong	when a divisor of this group containing substitutions of order $p$ could belong	un diviseur de ce groupe
+en	59	$b_{\frac{1}{0}}$ does not move.	$b_{\frac{1}{0}}$ does not vary.	ne varie pas
+fr, en	64	printer's number left out	24572	read on a sharper copy
