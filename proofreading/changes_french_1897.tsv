@@ -1,0 +1,40 @@
+page of the print	before	after	reason
+v	M. Paul Dupuy	M.~Paul Dupuy	set
+vi, vii, viii, ix	no space where the page begins (for example ``quedes'')	space	fault of our setting
+1	heading of the page left out	Œuvres mathématiques d'Évariste Galois. I. Articles publiés par Galois	as in the print
+2	immédialement	immédiatement	our error; print: immédiatement
+4	\ddots ; (first display)	\ddots , (first display)	sign after the display
+8	mark of the misprint behind the formula	mark behind $x=3-$	place of the misprint
+9	f (italic)	f (upright), as in the print, on the whole page	form of the sign
+9, 11, 13, 15, 33, 51	page number of the print not in the margin	page number	added
+13	second formula not marked	marked as a misprint	the formula contradicts the text; the same in 1846
+15	p. 438 (note)	p. 428	our error; the 1846 printing has 428 too
+17	E. G. at the end of note 2	(out)	printer's sheet mark
+17	(mod p) in the sentence on Fx	(mod. p)	as in the print
+19	n'avons besoin pour cela, que	n'avons besoin pour cela que	comma not in the print
+26	long-temps sur	longtemps sur	hyphen of the line end
+31	d'irrationalité	d'irrationnalité	as in the print
+33	E. G. at the end of the notes	(out)	printer's sheet mark
+34	faut, suffit (italic)	faut, suffit upright within the italics	as in the print
+35	$\frac{x^n-1}{x-1}=0,$	$\frac{x^n-1}{x-1}=0.$, marked as a misprint	the print has a full stop, 1846 a comma
+36	dans celle fonction	dans cette fonction	no misprint: the print has cette
+40	étant d'autres valeurs de r; étant les diverses valeurs de r (upright, note)	italic	as in the print
+41	lemme I (first time)	lemme 1	as in the print
+41	toutes (italic, theorem III)	toutes upright within the italics	as in the print
+42	original wording of the theorem in the note (upright)	italic	as in the print
+42	proprieté	propriété	no misprint: the print has propriété
+42	numérique (italic, proposition IV)	numérique upright within the italics	as in the print
+44	\theta_p=\theta_0 (display)	\theta_p=\theta_1 (in the line), marked as a misprint	silently changed by us
+46	table (G)	commas at the ends of all rows	checked
+47	f(m)=am+b	f(m)=am+b,	comma of the print
+47, 48	rows of dots of another length	rows of dots as in the print	as in the print
+49	$x_{k},x_{f(k)}$	$x_{k}$, $x_{fk}$	as in the print
+49	E. G. at the foot	(out)	printer's sheet mark
+53	a_{k_1,k_1,k_3,...}	a_{k_1,k_3,k_3,...} (misprint of the print, now read rightly)	read on the sharp copy
+54	label (a) upright	label (a) italic	as in the print
+56	no sign after the second display	comma	as in the print
+57	label (m')	italic	as in the print
+57	\emph{en substituant $p$ à l'indice $k_2$} not marked	marked as doubtful	no clear sense; the same in 1846
+58	(\mod p)	(mod p)	set
+64	printer's number left out	24572	read on a sharper copy
+3--4	a-x, 1/(a-x) ... : no mark	the four places where a parenthesis is lost are marked as misprints	seen in the first printing of 1829 and in the edition of 1846

@@ -1,5 +1,5 @@
 """Exact checks for the statements about groups in the critical notes on Galois (print of 1897).
-Python 3, standard library only. Written by Claude Opus 5.6 at effort max, 22 December 2026. CC0 1.0.
+Python 3, standard library only. Written by Claude Opus 5.6 at effort max, 22 and 23 December 2026. CC0 1.0.
 A substitution of n letters is a tuple g; the letter i goes to g[i]."""
 from itertools import product, combinations
 
@@ -104,3 +104,72 @@ for p in (3, 5, 7, 11, 13):
         return f
     ok = all(all(T(m, N)(T(n, N)(k)) == T(n, N)(T(m, N)(k)) for k in pts) == ((m - n)**2 % p == 2 * N % p) for N in range(1, p) for m, n in combinations(range(p), 2))
     print(f"  p={p}: exactly when (m-n)^2 = 2N: {ok} | N for which all of them commute:", [N for N in range(1, p) if all((m - n)**2 % p == 2 * N % p for m, n in combinations(range(p), 2))])
+
+print("P. 6: the continued fraction of the square root of 8")
+a, b, d, out = 0, 1, 8, []                              # x = (a + sqrt d)/b; the period begins when x > 1 and its conjugate lies between 0 and -1
+for step in range(5):
+    q = (a + 2) // b                                    # 2 is the whole part of the square root of 8
+    out.append((q, a * a < d and (a - b)**2 < d < (a + b)**2)); a = q * b - a; b = (d - a * a) // b
+print("  terms and whether the period can begin there:", out)
+
+print("P. 12: 2w^8 + 2(1-w)^8 = 1, degrees of the irreducible factors modulo primes")
+def trim(f):
+    while f and f[-1] == 0: f.pop()
+    return f
+def remainder(f, g, p):
+    f = f[:]; inv = pow(g[-1], -1, p)
+    while len(f) >= len(g):
+        c = f[-1] * inv % p
+        for i in range(len(g)): f[len(f) - len(g) + i] = (f[len(f) - len(g) + i] - c * g[i]) % p
+        trim(f)
+    return f
+def product_mod(f, g, m, p):
+    r = [0] * max(1, len(f) + len(g) - 1)
+    for i, x in enumerate(f):
+        for j, y in enumerate(g): r[i + j] = (r[i + j] + x * y) % p
+    return remainder(trim(r), m, p)
+def common(f, g, p):
+    while g: f, g = g, remainder(f, g, p)
+    inv = pow(f[-1], -1, p); return [x * inv % p for x in f]
+def factor_degrees(f, p):
+    """degrees of the irreducible factors of f modulo p; f must have no multiple root modulo p"""
+    g = trim([x % p for x in f]); n = len(g) - 1; h = [0, 1]; roots = {}
+    assert n == len(f) - 1 and len(common(g, trim([i * x % p for i, x in enumerate(g)][1:]), p)) == 1
+    for k in range(1, n + 1):                           # number of roots in the field with p^k elements
+        r, base, e = [1], h, p
+        while e:
+            if e & 1: r = product_mod(r, base, g, p)
+            base = product_mod(base, base, g, p); e >>= 1
+        h = r; t = h + [0] * (2 - len(h)); t[1] = (t[1] - 1) % p; t = trim(t); roots[k] = len(common(g, t, p)) - 1 if t else n
+    out = []
+    for k in range(1, n + 1):
+        out += [k] * ((roots[k] - sum(d for d in out if k % d == 0)) // k)
+    return out
+F = [1, -16, 56, -112, 140, -112, 56, -16, 4]           # 2w^8 + 2(1-w)^8 - 1, lowest power first
+print("  17:", factor_degrees(F, 17), "| 31:", factor_degrees(F, 31), "(the square root of 2 exists modulo both)")
+primes = [p for p in range(5, 1500) if p != 7 and all(p % q for q in range(2, int(p**.5) + 1))]   # modulo 7 there is a multiple root
+print("  all patterns:", sorted({tuple(factor_degrees(F, p)) for p in primes}))
+print("  patterns when the square root of -1 exists:", sorted({tuple(factor_degrees(F, p)) for p in primes if p % 4 == 1}))
+
+print("P. 31: number of linear substitutions of 2n indices, and of those that keep the bilinear form up to a factor")
+for n, p in ((1, 3), (1, 5), (2, 3)):
+    A = 1
+    for i in range(2 * n): A *= p**(2 * n) - p**i
+    B = (p - 1) * p**(n * n)
+    for i in range(1, n + 1): B *= p**(2 * i) - 1
+    print(f"  n={n}, p={p}: {A} and {B}")
+print("  counted for n=1, p=3:", sum((a * d - b * c) % 3 != 0 for a, b, c, d in product(range(3), repeat=4)))
+
+print("P. 52: nine letters in a square")
+ix = lambda k, l: k % 3 * 3 + l % 3
+L = [(k, l) for k in range(3) for l in range(3)]
+rows = [tuple(ix(k + 1, l) for k, l in L), tuple(ix(-k, l) for k, l in L), tuple(ix(k, l + 1) for k, l in L), tuple(ix(k, -l) for k, l in L)]
+exchange = tuple(ix(l, k) for k, l in L); G, H = generated(rows + [exchange]), generated(rows)
+def system(S): return all(set(S) == {g[x] for x in S} or not set(S) & {g[x] for x in S} for g in H)
+print("  G:", len(G), "| primitive", is_primitive(rows + [exchange], 9), "| solvable", is_solvable(G), "| H:", len(H), "| systems of three letters of H that contain (0,0):", [[L[x] for x in (0, i, j)] for i, j in combinations(range(1, 9), 2) if system((0, i, j))])
+
+print("P. 55: the group of p. 22 for p = 5")
+p = 5; ix = lambda k, l: k % p * p + l % p; L = [(k, l) for k in range(p) for l in range(p)]
+half = [tuple(ix(k + 1, l) for k, l in L), tuple(ix(2 * k, l) for k, l in L), tuple(ix(k, l + 1) for k, l in L), tuple(ix(k, 2 * l) for k, l in L)]
+G, H = generated(half + [tuple(ix(l, k) for k, l in L)]), generated(half)
+print("  primitive", is_primitive(half + [tuple(ix(l, k) for k, l in L)], 25), "| divided into", len(G) // len(H), "groups H | letters moved by the substitutions that keep (0,0):", sorted({sum(g[x] != x for x in range(25)) for g in G if g[0] == 0}))

@@ -1,0 +1,303 @@
+% Critical notes on the Oeuvres mathématiques (Paris 1897) and the Manuscrits (Paris 1908) of Évariste Galois.
+% Written by AI: OpenAI GPT-5.6 Sol in Pro mode (first version of the notes on 1897, August 2026); Claude Opus 5.6 at effort max
+% (22 and 23 December 2026: everything examined, rewritten and corrected; the notes on 1908). CC0 1.0.
+\documentclass[11pt,a4paper]{article}
+\pdfinfoomitdate=1
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french,main=english]{babel}
+\usepackage{lmodern,microtype,amsmath,amssymb,xcolor,needspace}
+\usepackage[a4paper,left=28mm,right=28mm,top=25mm,bottom=25mm]{geometry}
+\definecolor{Teal}{RGB}{24,94,104}
+\definecolor{Ochre}{RGB}{142,70,28}
+\usepackage[colorlinks=true,linkcolor=Teal,urlcolor=Teal,pdfauthor={Notes by AI (OpenAI GPT-5.6 Sol, Claude Opus 5.6)},pdftitle={Critical notes on the works of Évariste Galois (Oeuvres mathématiques, 1897; Manuscrits, 1908)}]{hyperref}
+\emergencystretch=1.5em
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\newcommand{\fr}[1]{\foreignlanguage{french}{\emph{#1}}}
+% \Note{page of the print}{title}
+\newcommand{\Note}[2]{\par\addvspace{12pt plus 2pt}\pagebreak[2]{\sffamily\bfseries\color{Ochre}P.~#1}\quad{\bfseries #2}\par\nopagebreak}
+\newcommand{\Part}[1]{\par\Needspace*{8\baselineskip}\addvspace{20pt plus 3pt}\phantomsection\pdfbookmark[1]{#1}{part-#1}{\large\bfseries #1}\par\nopagebreak\smallskip\hrule\nopagebreak}
+\newcommand{\Book}[1]{\par\Needspace*{12\baselineskip}\addvspace{26pt plus 4pt}\phantomsection\pdfbookmark[0]{#1}{book-#1}{\centering\Large #1\par}\nopagebreak\medskip}
+\begin{document}
+{\LARGE Critical notes on the works of Évariste Galois\par}\smallskip
+{\large \fr{Œuvres mathématiques}, Paris 1897, and \fr{Manuscrits}, Paris 1908\par}\medskip
+23 December 2026\par\bigskip
+
+These notes belong to the edition of the two volumes in French and English. They say where a statement or a proof needs a condition or a step that is not printed, what follows from this, and where the manuscript throws light on a difficulty. Misprints are not repeated here; the edition lists them in its appendix. The page numbers are those of the two prints, which the edition gives in the margin.
+
+The notes are the work of AI. OpenAI GPT-5.6 Sol in Pro mode wrote the first version of the notes on the volume of 1897 in August 2026. On 22 and 23~December 2026 Claude Opus 5.6 at effort max examined every one of them again, wrote them anew, corrected or withdrew those that did not hold, and wrote the notes on the volume of 1908; the last section names the corrections. OpenAI GPT-6.2 Sol at reasoning effort max, which translated both volumes, had pointed out many of the places. The statements about particular groups and equations were computed exactly, with the programs \texttt{check\_groups.py} (1897) and \texttt{check\_manuscripts.py} (1908) that stand beside this file.
+
+\fr{Tannery} is Jules Tannery, \fr{Manuscrits de Évariste Galois}, Paris 1908, who compared the print of 1897 with the manuscripts. \fr{Dickson} is L.~E. Dickson, \emph{Linear Groups, with an Exposition of the Galois Field Theory}, Leipzig 1901; \fr{Burnside} is W. Burnside, \emph{Theory of Groups of Finite Order}, Cambridge 1897; \fr{Abel} is the edition of his \fr{Œuvres complètes} by L.~Sylow and S.~Lie, Christiania 1881.
+
+\Book{Œuvres mathématiques, 1897}
+
+\Part{Papers published by Galois}
+
+\Note{6}{Where the periods begin}
+Galois says that, if the root one is looking for is periodic at all, the periods begin at the latest with the transformed equation that has one root greater than one and another between \(0\) and \(-1\). For equations of the second degree this is right. In an equation of a higher degree the root between \(0\) and \(-1\) can belong to another factor. An example is \((x^2-8)(2x+1)=0\). It has the root \(\sqrt8\), which is greater than one, and the root \(-\frac12\). But in
+\[
+\sqrt8=2+\cfrac{1}{1+\cfrac{1}{4+\cfrac{1}{1+\cfrac{1}{4+\cdots}}}}
+\]
+the period \(1\), \(4\) begins only with the next transformed equation, because \(-\sqrt8\) does not lie between \(0\) and \(-1\).
+
+\Note{9}{The quotient of two differences}
+The theorem is stated for any two functions. The proof uses three things that have to be assumed. The quotient needs \(f(x+h)\ne f(x)\). The function \(Fx-P\,fx\), which has the same value at \(x\) and at \(x+h\), must have a greatest or a least value between them; this is certain if \(F\) and \(f\) are continuous. And from \(k=\psi(P)\) one obtains \(P=\varphi(k)\) only if different values of \(P\) give different values of \(k\).
+
+If \(F\) and \(f\) are continuous from \(x\) to \(x+h\) and have derivatives between these limits, and if \(f'\) does not vanish there, then \(P=\dfrac{F'(k)}{f'(k)}\) for some \(k\) between \(x\) and \(x+h\). This is what is now called Cauchy's mean value theorem.
+
+The corollary does not follow, since the limit need not exist. For \(Ft=|t|\), \(ft=t\) and \(x=0\) the quotient is \(\dfrac{|h|}{h}\), which is \(1\) for \(h>0\) and \(-1\) for \(h<0\).
+
+\Note{11}{The condition for primitive equations of degree \(p^\nu\)}
+According to statement 3\textsuperscript{o}, two roots of a primitive equation of degree \(p^\nu\) that is solvable by radicals determine the others rationally, apart from the cases that are listed. This is too narrow. The substitutions
+\[
+k\;\to\;a k^{2^r}+b\qquad(a\ne0,\ r=0,1,2)
+\]
+of the field with \(8\) elements form a primitive and solvable group of \(8\cdot7\cdot3=168\) permutations. The three substitutions \(k\), \(k^2\), \(k^4\) leave the letters \(0\) and \(1\) in their places, so that the other roots are not rational functions of these two. The degree \(8\) is not among the exceptions: the only divisor \(a^\alpha\) of \(\frac{8-1}{2-1}=7\) is \(7\), and \(3=2\) (mod.~\(7\)) is false.
+
+Galois gives these substitutions himself in the paper on the theory of numbers, which appeared two months later (pp.~21--22). In the letter to Chevalier he calls the condition of the \fr{Bulletin} too restrictive (p.~27).
+
+\Note{12}{The modular equations of degree 8 and 12}
+Galois says here that the modular equations of a degree higher than the sixth cannot be lowered. In the letter to Chevalier he corrects this: the reduction from degree \(p+1\) to degree \(p\) is possible for \(p=5\), \(7\) and \(11\), and for no greater \(p\) (pp.~28--29). Liouville's note on p.~12 refers to this. A proof is in Dickson, §~262, with a reference to the earlier ones by Betti and Gierster.
+
+\Note{12}{For which moduli the modular equation is solvable}
+For particular values of the modulus Galois allows only two cases in which the equation of the degree \(p+1\) is solvable by radicals: one root is rationally known, or all roots are rational functions of one another. A third case is possible, in which no root is known and one root does not determine the others.
+
+Take \(k=\frac{1}{\sqrt2}\), the modulus of the lemniscate, and \(p=7\). The modular equation of the seventh order is \(\sqrt[4]{k\lambda}+\sqrt[4]{k'\lambda'}=1\) (C.~Guetzlaff, \emph{Journal für die reine und angewandte Mathematik} 12, 1834, pp.~173--177). With \(\lambda=\sqrt2\,w^4\) it becomes
+\[
+2w^8+2(1-w)^8=1 .
+\]
+This equation is solvable by radicals, since it is an equation of the fourth degree for the square of \(w-\frac12\). Modulo \(17\) it is irreducible; so none of its roots is rationally known. Modulo \(31\) it has two roots that are whole numbers and three irreducible factors of the second degree; so the roots are not rational functions of one another. (Modulo both numbers \(2\) is a square, so that \(k\) may be counted among the known quantities.)
+
+The rule becomes right for this example when \(\sqrt{-1}\) is adjoined. The elliptic functions of this modulus have a complex multiplication, by \(\sqrt{-1}\), and after the adjunction all roots are rational functions of one another.
+
+\Note{14}{The number \(k\)}
+If \(X\) consists of the single term \(cx^n\), then \(nX-xX'\) is \(0\) for every \(x\), and \(k\) would be \(0\). In this case every positive number can be taken for \(k\). The same holds for \(Y\) and \(h\).
+
+\Note{17}{Roots of a congruence and radicals}
+The note at the foot of the page gives \(x^2+x+1=0\) (mod.~\(2\)) as an example of a congruence whose roots cannot be expressed by radicals. The formula for equations of the second degree fails here, because it divides by \(2\). But the roots satisfy \(x^3=1\), and so they are cube roots of unity. In the same way every root of an irreducible congruence of degree \(\nu\), other than \(0\), is a root of unity, since \(x^{p^\nu-1}=1\).
+
+\Note{18}{Why \(\mu\) is not greater than \(\nu\)}
+The argument uses that \(i\) is in its turn a rational function of the roots of \(x^{p^\nu}=x\), as in the general proposition of the note on this page. Then \(i^{p^\nu}=i\), hence \(h^{p^\nu}=h\) for every rational function \(h\) of \(i\). All roots of \(x^{p^\mu}=x\) are such functions, and since \(x^{p^\nu}=x\) has only \(p^\nu\) roots, \(\mu\) is not greater than \(\nu\).
+
+\Note{20}{The powers of \(a\) and \(a_1\)}
+The formulas \(a^{m(p-1)}=1\) and \(a_1^{m(p-1)}=1\) hold if \(a\) and \(a_1\) are not divisible by \(p\). The values that are found, \(a=-1\) and \(a_1=1\), satisfy this condition, and the calculation is right.
+
+\Note{21}{How to find the roots of a congruence}
+Three steps need a supplement.
+
+If \(Fx\) is divided by the factor it has in common with \(F'x\), every root is left once, except that a root which occurs \(p\) times, or a multiple of \(p\) times, is lost. The common factor contains these roots and has to be examined as well. For \(x^3-1=(x-1)^3\) (mod.~\(3\)), \(F'x\) is itself \(0\). In such a case \(Fx\) is the \(p\)th power of a polynomial, and one goes on with this polynomial.
+
+The equation \(x^{p-1}=1\) has all whole numbers (mod.~\(p\)) as roots except \(0\), which has to be tried separately.
+
+The factor common to \(Fx=0\) and \(x^{p^\nu-1}=1\) contains the solutions of the order \(\nu\), but also those of every order that divides \(\nu\); for \(\nu=2\), for example, also the whole numbers.
+
+\Note{22}{The converse}
+Galois says that a primitive equation of degree \(p^\nu\) is not solvable by radicals unless it satisfies the conditions he has just stated, that is, unless its substitutions have the form \(k\to(ak+b)^{p^r}\); he excepts the degrees \(9\) and \(25\). There are more exceptions. Let \(p\) be a prime number greater than \(3\), and let the \(p^2\) roots be numbered by two indices. The substitutions
+\[
+(k,l)\to(ak+b,\;cl+d)\qquad\text{and}\qquad(k,l)\to(al+b,\;ck+d)\qquad(a,c\ne0)
+\]
+form a primitive and solvable group of \(2p^2(p-1)^2\) permutations. The group of Galois has \(2p^2(p^2-1)\) permutations in this degree. As \((p-1)^2\) does not divide \(p^2-1\), the first group is not contained in it. In the letter to Chevalier Galois writes that there are few exceptions, but that there are some (p.~27).
+
+\Part{Letter to Auguste Chevalier}
+
+\Note{29}{The associated letters for \(p=7\) and \(p=11\)}
+For \(p=7\) the pairs of associated letters are \(\infty\,0\), \(1\,3\), \(2\,6\), \(4\,5\). Of the \(168\) substitutions of the group, \(24\) permute these pairs among themselves. For \(p=11\) the pairs are \(\infty\,0\), \(1\,2\), \(3\,6\), \(4\,8\), \(5\,10\), \(9\,7\), when the misprint in the upper row is corrected, and \(60\) of the \(660\) substitutions permute them among themselves. The number of such arrangements of the letters is therefore \(168:24=7\) and \(660:60=11\), and the equation can be lowered to the degree~\(p\).
+
+\Note{30}{Legendre's relation}
+According to Tannery (p.~5), the manuscript has \(E'F''-E''F'=\dfrac{\pi}{2}\sqrt{-1}\) in place of the printed formula \(FE'+EF'-FF'=\dfrac{\pi}{2}\). The two say the same if the letters of the manuscript are understood as half-periods. Let \(F\), \(E\) be the complete integrals for the modulus \(k\) and \(F_1\), \(E_1\) those for the complementary modulus, so that the printed formula reads \(FE_1+EF_1-FF_1=\dfrac{\pi}{2}\). The half-periods of the integral of the first kind are \(F\) and \(F_1\sqrt{-1}\), those of the integral of the second kind \(E\) and \((F_1-E_1)\sqrt{-1}\). With these values for \(F'\), \(F''\), \(E'\), \(E''\) one obtains
+\[
+E'F''-E''F'=\bigl(EF_1-(F_1-E_1)F\bigr)\sqrt{-1}=\frac{\pi}{2}\sqrt{-1}.
+\]
+This is our reading of the letters.
+
+\Note{31}{The groups of the two equations of division}
+For \(n=1\) the group of the equation for the division of the periods is, as Galois says, that of all linear substitutions of two indices. For \(n>1\) his number is too large. The periods are connected by relations, and for this reason the substitutions of the group must leave a certain bilinear form of the \(2n\) indices unchanged up to a factor. The number of such substitutions is
+\[
+(p-1)\,p^{n^2}(p^2-1)(p^4-1)\ldots(p^{2n}-1).
+\]
+For \(n=2\), \(p=3\) this gives \(103{,}680\), and the formula of Galois \(24{,}261{,}120\). C.~Jordan examined these groups (\fr{Traité des substitutions}, Paris 1870, pp.~171--186); see also Dickson, §~110.
+
+The second equation, for the division of a sum of \(n\) terms, is solvable by radicals if the division of the periods is known. All its roots then follow from one of them by the addition of known periods, and the substitutions of its group commute. For \(n=1\) this is the theorem of Abel, who names the condition (\fr{Recherches sur les fonctions elliptiques}, §§~IV and V, Abel I, pp.~291--314). Without it the group of the second equation contains that of the first, which in general is not solvable. The same condition is missing in the paper on this subject that Tannery published; see the note to pp.~58--59 there.
+
+\Part{Memoir on the conditions for the solvability of equations by radicals}
+
+\Note{36}{Lemma III}
+The proof shows that \(a\) is the only root common to the given equation and to the equation \(F(V,X)=0\). It does not say why \(a\) is then a rational function of \(V\). The given equation has no equal roots. The greatest common divisor of the two polynomials is therefore \(X-a\), and since it is found by divisions, its coefficients are rational in \(V\).
+
+In the margin of the manuscript Poisson wrote that the proof is not sufficient, but that the lemma is true by no.~100 of Lagrange's memoir. Galois added that he had copied the proof from the memoir he presented in 1830, and closed: \fr{On jugera}, ``Let the reader judge.'' Liouville left both remarks out (Tannery, p.~7).
+
+\Note{40}{Proposition II: the number \(p\)}
+Galois had first written that the auxiliary equation is \fr{de degré \(p\) premier}, ``of prime degree \(p\),'' and struck these words out. In the printed statement \(p\) is no longer explained. It has to be understood as the number of the groups, which is also how the proof uses it: the equation in \(V\) splits into \(p\) factors. In this sense the proposition holds for every irreducible auxiliary equation.
+
+\emph{Proof.} Let \(K\) be the field of the known quantities, \(L\) the field generated by all roots of the given equation, \(G\) its group, and \(r\) a root of the auxiliary equation. An irreducible factor \(f(V)\) of the equation in \(V\), after \(r\) is adjoined, has coefficients that lie in \(K(r)\) and in \(L\), hence in the field \(E\) of the quantities common to both. The group is thus reduced to the group \(H\) of the substitutions of \(G\) that leave the quantities of \(E\) unchanged. The substitutions of \(G\) change \(f(V)\) into the other factors, and each of these arises when \(r\) is replaced by another root of the auxiliary equation. Their number \(p\) is the degree of \(E\) over \(K\).
+
+This number divides the degree of the auxiliary equation. If that degree is prime, there are either as many groups as the degree says or only one. In general there may be fewer. If a root of \(r^4=2\) is adjoined to the equation \(x^2=2\), the group divides into two groups and not into four.
+
+Beside the proof Galois wrote that something was to be completed in it and that he had no time; the note on p.~40 quotes this. Tannery (pp.~9--10) prints an explanation that Liouville had drafted for the case of a prime degree, and says that Liouville then saw that the proposition does not require it.
+
+\Note{41}{Proposition III: the missing proof}
+The print only says that the proof will be found. Let \(M\) be the field generated by all roots of the auxiliary equation, and let \(K\), \(L\), \(G\) be as above. Together with a quantity, \(M\) and \(L\) both contain all quantities conjugate to it, and so does the field \(E\) of the quantities common to them. The group \(H\) that belongs to \(E\) is therefore a normal subgroup of \(G\), and the groups into which \(G\) divides all have the same substitutions.
+
+The statement stands in the margin of the manuscript and is dated 1832. The older one, which the note on p.~41 quotes, had been struck out; Liouville deciphered it (Tannery, p.~10).
+
+\Note{43}{The root of unity \(\alpha\)}
+Galois chooses the smallest prime number \(p\) for which a single extraction of a \(p\)th root makes the group smaller. He then says that a \(p\)th root of unity \(\alpha\) can be adjoined without any change of the group, because \(\alpha\) is found by extracting roots of lower degrees. But several extractions together may do what no single one of them does.
+
+An example is \(x^7-2=0\), when \(\sqrt{-7}\) is known. The group consists of the \(21\) substitutions \((k,\ ak+b)\) with \(a=1\), \(2\), \(4\). No single square root, cube root or fifth root makes it smaller, but the seventh root of \(2\) does, and so \(p=7\). If now a seventh root of unity \(\alpha\) is adjoined, only the \(7\) substitutions \((k,\ k+b)\) are left. To find \(\alpha\) from \(\sqrt{-7}\) one needs a cube root, but before it \(\sqrt{-3}\), which does not change the group.
+
+The conclusion is not affected. One adjoins the necessary roots of unity first, one extraction after the other. If the group becomes smaller on the way, this is already a step of the kind that Galois describes, with a smaller prime number.
+
+\Note{44}{The function \(\theta\)}
+The \(p\)th root that is adjoined must not be zero, and the expression \(\theta+\alpha\theta_1+\alpha^2\theta_2+\ldots+\alpha^{p-1}\theta_{p-1}\) may vanish. One then takes another \(p\)th root of unity, \(\alpha^2\), \(\alpha^3\), \ldots\ or \(\alpha^{p-1}\), in place of \(\alpha\). The sums cannot all vanish, because in that case \(\theta,\theta_1,\ldots,\theta_{p-1}\) would be equal to each other.
+
+\Note{46}{Proposition VI}
+The last sentence supposes that the roots of unity are known, as Galois assumes on p.~43. Without this it does not hold. If the real cube root of \(2\) is adjoined to the rational numbers, \(x^3-2=0\) becomes reducible, but a factor of the second degree remains, and with it a group of two permutations.
+
+\Part{On primitive equations that are solvable by radicals}
+
+\Note{51--52}{Two letters in a common system; why the degree is a power of a prime number}
+On p.~52 it is said that in the group \(H\) any two letters belong to a common system of \(P\) letters, because otherwise \(G\) would not be primitive. This does not follow. Let nine letters stand in a square, and let \(G\) consist of the \(72\) substitutions that permute the rows among themselves and the columns among themselves and may also exchange rows and columns. \(G\) is primitive and solvable. The \(36\) substitutions that do not exchange rows and columns form a group \(H\), and \(n=2\). Its systems of three letters are the three rows and the three columns and no others, so that two letters which stand neither in one row nor in one column do not belong to a common system. From the primitivity of \(G\) it follows only that a chain of such systems leads from any letter to any other.
+
+There is a shorter way to the result \(N=p^\nu\). A smallest normal subgroup of the group that contains more than the identity is commutative, because the group is solvable, and all its substitutions except the identity have the same prime number \(p\) as period. It connects all letters, because the group is primitive. A commutative group that connects all letters has as many substitutions as there are letters. The number of letters is therefore a power of \(p\). (Burnside, §~134.)
+
+The letters can then be numbered by \(\nu\) indices (mod.~\(p\)) in such a way that every substitution of the group is linear. For \(\nu=2\) this is the form (A) of p.~55. That the equation is solvable is used here: the group of all permutations of \(p^2\) letters is primitive, but for \(p>2\) it is not linear.
+
+\Note{55}{The order of a substitution}
+In this fragment the order of a substitution is the number of letters it moves. This can be seen on p.~60, where the substitutions of the order \(p+1\) have a period of two terms. Of the \(p+1\) letters of p.~59 a substitution leaves two, one or none in place, and its order is \(p-1\), \(p\) or \(p+1\).
+
+\Note{55}{Substitutions that move only \(p^2-p\) letters}
+Galois supposes that the primitive group \(G\) is divided into conjugate groups that are not primitive, and says that a substitution of \(G\) cannot move just \(p^2-p\) letters, because \(G\) would then not be primitive. The group in the note to p.~22 shows that this is possible. It is primitive, and it is divided into two groups of the form \(H\), of which the first consists of the substitutions \((k,l)\to(ak+b,\;cl+d)\). It contains the substitutions \((k,l)\to(ak,\;l)\), which leave \(p\) letters in place. These groups are among the exceptions that are missing on p.~22.
+
+\Note{56}{Which of the two indices changes}
+The \(p\) letters that are to stay in place are those for which \(k_1=0\). The substitutions \((a_{k_1,k_2},\ a_{k_1,\varphi k_2})\) and \((a_{k_1,k_2},\ a_{k_1,mk_2})\) move them. The two indices have to be exchanged: \((a_{k_1,k_2},\ a_{\varphi k_1,k_2})\) and \((a_{k_1,k_2},\ a_{mk_1,k_2})\). This is how Galois writes the second of them on p.~57. The edition of 1846 has the same as that of 1897, and Tannery notes no difference from the manuscript.
+
+\Note{49, 57, 58}{The identical substitution}
+Three statements are meant without the identity. On p.~49 it is said that the substitution \(x_k\), \(x_{ak+b}\) never leaves two letters in their places. On p.~57 the number \(m\) is said to be less than \(2\). On p.~58 no letter except \(a_{0,0}\) is said to remain in place in the \(p^2-1\) substitutions that are given there; the identity is one of them. The conclusions that Galois draws are not affected.
+
+\Note{60}{Why two of the substitutions commute, and \(p=3\)}
+The equation
+\[
+n+\frac{N}{\dfrac{N}{k-m}+m-n}=m+\frac{N}{\dfrac{N}{k-n}+n-m}
+\]
+says that the substitutions \(k,\ m+\dfrac{N}{k-m}\) and \(k,\ n+\dfrac{N}{k-n}\) give the same result in either order. For arbitrary \(m\) and \(n\) this is not so; it holds exactly when \((m-n)^2=2N\). It is true here because the group is solvable.
+
+The group is primitive, of degree \(p+1=2^n\), and it is supposed to contain, besides the identity, only substitutions of the orders \(p\) and \(p+1\). Those that leave one given letter in place form a group of \(p\) substitutions; for the letter \(\infty\) they are the substitutions \((k,\,k+b)\), since \((k,\,ak+b)\) with \(a\ne1\) leaves a second letter in place. The whole group therefore has \((p+1)p\) substitutions, of which \((p+1)(p-1)\) leave exactly one letter in place, and \(p\) leave none. By the note to pp.~51--52 the group contains a commutative normal subgroup of \(p+1\) substitutions, which leave no letter in place, except for the identity. These are the \(p\) substitutions of the order \(p+1\), and so any two of them commute.
+
+The conclusion \(p=3\) is right, and with it the statement on p.~61 that the reduced group contains no substitutions of the order \(p\) when \(p>3\). It agrees with the list of all groups of fractional linear substitutions in Dickson, §§~260--262.
+
+\Part{Smaller differences between the manuscript and the print}
+
+Tannery notes, among others, the following. On p.~41 the letters \(\mu\), \(\nu\) stand for \(p\), \(n\) in the manuscript; Liouville changed them, and made a similar change in the letter (Tannery, p.~10). The sentence in parentheses on pp.~43--44 is a note in the margin (p.~10). On p.~46 Galois wrote only \fr{Journal de l'École, XVII} (p.~10). On p.~52 he has 1\textsuperscript{o} for \fr{en premier lieu}, which is Liouville's (p.~15). On p.~57 the word \fr{est} in line 3 and the wording of line 16 are Chevalier's (p.~15). The formula with \(b_{m_1k_1+n_1k_2,\,m_2k_1+n_2k_2}\) on p.~58 is right in the print of 1897, which thereby removes an error of Chevalier and of the edition of 1846 (p.~15).
+
+\Book{Manuscrits, 1908}
+
+\Part{Tannery's introduction and descriptions}
+
+\Note{18}{The day of Galois's death}
+The 30th of May 1832 is the day of the duel. Galois died on the 31st, as Émile Picard says in the introduction to the volume of 1897 (p.~vi).
+
+\Note{36--37}{The order in which a function vanishes}
+Tannery puts the word ``proved'' in quotation marks. Two functions show where the reasoning fails. For \(\varphi(z)=z\log z\) the quotient \(\varphi(z)/z^n\) vanishes with \(z\) when \(n<1\) and is infinite when \(n\ge1\); at the limit \(p=1\) it is itself infinite. For \(\varphi(z)=z/\log z\) it vanishes when \(n\le1\) and is infinite when \(n>1\); at the limit it is zero, although every greater exponent makes it infinite. In neither case is there an exponent for which the quotient is finite and different from zero, and a series in powers of \(z\) like the one on p.~37 does not exist.
+
+\Part{Permutations, and the group of an equation (pieces H to L)}
+
+\Note{39}{Theorem III and the last theorem of the page}
+Theorem III is the theorem that bears Cauchy's name today: a group whose order is divisible by a prime number \(p\) contains a substitution with the period \(p\). Burnside (p.~90) refers for it to Cauchy, \fr{Exercices d'analyse} III, 1844, p.~250, twelve years after the death of Galois.
+
+In the last theorem, if a complete substitution of the order \(m\) is one that carries all \(m\) letters round in one circle, it makes the group irreducible by itself, in the sense of p.~43. Together with one that does this with \(m-1\) letters it makes the group primitive.
+
+\Note{40}{Functions with \(m\) values}
+The second theorem on functions of \(m\) letters is right for every \(m>4\) with one exception, \(m=6\). Number the six letters by \(0\), \(1\), \(2\), \(3\), \(4\) and \(\infty\). The substitutions
+\[
+k\;\to\;\frac{ak+b}{ck+d}\qquad(\text{mod.}\ 5,\quad ad-bc\ne0)
+\]
+form a group of \(120\) permutations. A function that belongs to this group has \(720:120=6\) values, and it is a root of an equation of the sixth degree with symmetric coefficients. But it is neither symmetric nor alternating with respect to any five of the letters, for this would require \(120\) or \(60\) substitutions that leave the sixth letter in place, and there are only \(20\). Burnside (§~142) has the same group.
+
+The third theorem, that no equation of a degree higher than \(4\) can be solved or lowered, is meant for the equations whose coefficients are left undetermined.
+
+Of the systems of \(m\) even permutations Galois names the cases \(m=4n\) and \(4n+1\). They also exist for \(m=4n+3\): if \(m\) is odd, all powers of a substitution that carries the \(m\) letters round in one circle are even.
+
+\Note{42}{The conjugate of a root}
+Suppose that all roots of an equation are rational functions of one of them, and that \(fa\) is the conjugate of the imaginary root \(a\). Then \(fx\) is the conjugate of the root \(x\) for every \(x\) only if the substitution that exchanges the conjugate roots commutes with all the others. This is so for the equations of Abel, but not in general. The six numbers \(r+\omega\), in which \(r^3=2\) and \(\omega^2+\omega+1=0\), are the roots of
+\[
+x^6+3x^5+6x^4+3x^3+9x+9=0,
+\]
+and each of them is a rational function of any other. If \(r\) is the real cube root of \(2\) and \(fa=r+\omega^2\) the conjugate of \(a=r+\omega\), then \(fx\) is the conjugate of \(x\) for these two roots and for none of the other four.
+
+\Note{48}{The group of an equation with two factors}
+Galois combines each substitution of the group \(H\) with each of the group \(K\), as though the roots of the two factors could be permuted independently of each other. Take \(V=x^2-2\) and \(T=x^2-2x-1\), with the roots \(v_1=\sqrt2\), \(v_2=-\sqrt2\) and \(t_1=1+\sqrt2\), \(t_2=1-\sqrt2\). As soon as the roots of \(V\) are known, those of \(T\) are known as well, and \(H\) is the identical substitution. \(K\) contains the exchange of \(v_1\) and \(v_2\). The function \(v_1-t_1=-1\) is known. But the exchange of \(v_1\) and \(v_2\) alone turns it into \(-1-2\sqrt2\); one must exchange \(t_1\) and \(t_2\) at the same time.
+
+The number of permutations is right, but each substitution of \(K\) has to be continued to the roots of \(T\) in the right way. The torn piece of paper that Tannery prints in the note on p.~48 takes account of this. There the roots of the one equation are first expressed by those of the other, and every substitution then acts on both.
+
+\Note{49--50}{The root of unity \(\alpha\)}
+From \(\varphi(HS)=f(\alpha r)\) Galois concludes that \(\varphi(HS^2)=f(\alpha^2r)\). For this the substitution \(S\) must leave \(\alpha\) unchanged. The \(p\)th roots of unity therefore have to be among the known quantities, as is supposed on p.~43 of the memoir. For \(x^3-2=0\), when only the rational numbers are known, the conclusion is false. There \(H\) consists of the identity and the exchange of two roots, and if \(S\) is another such exchange, \(HS^2\) is again \(H\).
+
+\Part{Primitive equations (pieces M and N)}
+
+\Note{52}{The statements 2\textsuperscript{o} and 3\textsuperscript{o}}
+In 2\textsuperscript{o} the degree \(8\) is not excepted, since it is not of the form \(p^p\). But the group of \(168\) permutations in the note to p.~11 of the \fr{Œuvres} is primitive and solvable, and two roots do not determine the others. The same is true of the degree \(p^2\) for every \(p>3\) (note to p.~22 of the \fr{Œuvres}).
+
+Statement 3\textsuperscript{o} fails for \(m=3^3=27\). Number the letters by three indices (mod.~\(3\)). The substitutions that change the signs of the indices, permute the indices and add numbers to them form a primitive and solvable group of \(27\cdot48=1296\) permutations. Eight of them leave the letters \(0,0,0\) and \(1,0,0\) in place. When these two roots are known, an equation with a group of eight permutations is left, and a single cube root cannot solve it.
+
+\Note{53}{Lemma I}
+The second of the two congruences, \(tn\equiv t\) (mod.~\(m\)), is always right; the first one, \(n\equiv1\), follows from it only if \(t\) and \(m\) have no common divisor.
+
+\emph{Proof.} Divide \(G\) into the \(tn\) groups \(Kg\). A substitution \(k\) of \(K\) permutes these groups among themselves, since \(Kg\) goes over into \(Kgk\). It leaves \(Kg\) in place if \(gkg^{-1}\) belongs to \(K\), and by the hypothesis this is possible, for \(k\) different from the identity, only if \(g\) belongs to \(H\). The \(tn-t\) groups that lie outside \(H\) therefore fall into sets of \(m\) groups which \(K\) permutes among themselves, and \(tn-t\) is divisible by \(m\).
+
+An example in which only the second congruence holds is the group \(G\) of all \(24\) permutations of four letters, with \(K\) consisting of the identity and the exchange of the letters \(1\) and \(2\), and \(H\) of the four substitutions that exchange \(1\) and \(2\), or \(3\) and \(4\), or both, or nothing. Here \(m=2\), \(t=2\), \(n=6\).
+
+\Note{53}{Lemma II and the statement in Tannery's note}
+Lemma II is right. Galois proves it on pp.~13--14, in the lines that he crossed out at the beginning of the second memoir.
+
+The statement in Tannery's note, that the product \((p^\nu-p)(p^\nu-p^2)\ldots(p^\nu-p^{\nu-1})\) contains no prime factor greater than \(\frac{p^\nu-1}{\partial(p-1)}\) unless \(\nu=2\), is right too. The prime factors are \(p\) and those of \(p^j-1\) for \(j<\nu\). None of them is greater than \(p\) or than \(\frac{p^{\nu-1}-1}{p-1}\), and both numbers are smaller than \(\frac{p^\nu-1}{\partial(p-1)}\) for \(\nu>2\), because \(\partial\le p-1\).
+
+\Note{53--54}{Why Galois finds only the degrees \(p^p\)}
+Galois supposes that the group \(L\) is divided into \(p\) groups \(K\), and gives no reason for this number. If one leaves it open and calls it \(q\), the same calculation gives \(qr\equiv\nu\), hence \(q=\nu\) and \(r=1\), and nothing follows about \(p\).
+
+In fact there is such a group \(L\) for every \(p\) and every prime number \(\nu\). In the field of \(p^\nu\) elements the substitutions \(k\to ak\) give the group \(K\), when two elements count as the same letter if their quotient is a whole number (mod.~\(p\)); together with \(k\to k^p\), which has the period \(\nu\), they give \(L\). For \(p=2\), \(\nu=3\) these are \(7\) and \(21\) substitutions, and from them comes the group of \(168\) permutations of degree \(8\). The degrees \(p^p\), which Galois excepts here and on p.~52, are those in which \(\nu\) happens to be equal to \(p\).
+
+In the paper on the theory of numbers, which appeared in June 1830, Galois has the substitutions \(k\to(ak+b)^{p^r}\) for every degree \(p^\nu\) (\fr{Œuvres}, p.~22), and in the letter to Chevalier he calls the condition of the \fr{Bulletin} too restrictive (p.~27).
+
+\Part{The division of elliptic functions (piece O)}
+
+\Note{55--57}{Two roots determine the others}
+The congruence \(k\equiv ak+b\) (mod.~\(m\)) can have more than one solution when \(m=p^n\) and \(a-1\) is divisible by \(p\). For \(m=9\) the substitution \((k,\ 4k)\) leaves the letters \(0\), \(3\) and \(6\) in place. A root is therefore a rational function of two others if the indices of these two differ by a number that is not divisible by \(p\), but not of any two others.
+
+The result holds. The roots \(x_0\), \(x_p\), \(x_{2p}\), \ldots\ form a system of associated letters, and the substitutions of the group permute the \(p\) systems linearly (mod.~\(p\)). When the quantities \(\Phi\) are known, the substitutions that are left act on the roots of one system, numbered by \(0\), \(1\), \(2\), \ldots, as linear substitutions (mod.~\(p^{n-1}\)), and the reasoning can be repeated.
+
+\Note{58}{The roots \(p\) and \(q\)}
+In this paragraph \(p\) is a root of \((x)^m=0\) and no longer the prime number whose power is \(m\). If \(m\) is not itself a prime number, the root \(p\) must not already satisfy the equation \((x)^{m'}=0\) for a smaller number \(m'\), and none of the roots \((q)^l\) with \(l<m\) may be zero or occur in the first series. From \((p)^k=(q)^l\) one can conclude \(q=(p)^g\) only if \(l\) and \(m\) have no common divisor.
+
+\Note{58--59}{The division of the periods must be known}
+The proposition on p.~59 is right if \(p\) and \(q\), that is, the division of the periods, belong to the known quantities. All roots then follow from one of them, the group of the equation has only the substitutions \((x_{k.l},\ x_{k+b.l+d})\), and the equation is solvable by radicals. Abel had proved this, and he names the condition (Abel I, pp.~291--314). Galois does not name it here, and without it the proposition does not hold: the group then contains, in general, linear substitutions in which the two indices are mixed.
+
+The proof shows the place. In it \(x_{0.0}\) and \(x_{0.1}\) stay the same, and \(x_{1.0}\) goes over into any root \(x_{k.l}\) for which \(k\) is not zero. This is the substitution \((x_{i.j},\ x_{ki.li+j})\), which for \(l\ne0\) is not one of those that the proposition names. What the proof does show, when \(m\) is a prime number, is that every function is known which is invariant under all linear substitutions of the two indices.
+
+\Part{Linear differential equations; surfaces of the second degree (pieces P and Q)}
+
+\Note{60--61}{The common denominator}
+The \(n\) solutions \(u_1\), \(u_2\), \ldots, \(u_n\) have to be independent of one another; if one of them is a sum of multiples of the others, the denominator \(D\) is zero. In \(D=e^{-\int P\,dx}\) the integral contains an arbitrary constant, so that \(D\) is determined up to a factor. The formula also shows that, as long as \(P\) remains finite, \(D\) vanishes nowhere if there is one place where it does not vanish.
+
+For \(n=2\) Abel printed this formula in 1827 (Abel I, pp.~251--252). For every \(n\), and for \(n\) equations of the first order, to which Galois refers at the end, it was printed by J.~Liouville in 1838 (\fr{Journal de Mathématiques pures et appliquées} 3, pp.~342--349), six years after the death of Galois.
+
+\Note{65--66}{The quantities \(M\) and \(P\)}
+In \(M=\varphi(m,m',m'')\) only the terms of the second degree are meant; \(M\) is the coefficient of \(\rho^2\). The two values of \(\rho\) have the sum \(-2P\), and \(P\) is therefore half the sum of the two distances with the opposite sign. This changes nothing in the conclusion.
+
+The long equation on p.~66 was compared with the determinant of the three equations on p.~65. It is right in every term.
+
+\Book{Corrections to the notes of August 2026}
+
+The notes on the volume of 1897 in the readers of August 2026, in French and in English, are superseded by this document. These points were wrong in them:
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item p.~36, \fr{cette fonction}, and p.~42, \fr{propriété}: the print is right. The scan that was used then is not clear at these places.
+\item p.~36, Lemma III: it was Poisson, and not Galois, who called the proof insufficient.
+\item p.~40, Proposition II: the condition that the degree of the auxiliary equation be prime is not missing. The proposition is right when \(p\) is the number of the groups.
+\item p.~53: the print has \(a_{k_1,k_3,k_3,\ldots,k_\mu}\), and not \(a_{k_1,k_1,k_3,\ldots,k_\mu}\).
+\item p.~60: the notes said that the two substitutions need not commute and that \(p=3\) does not follow. They do commute, and it follows.
+\item p.~11: the English notes gave an example of degree \(16\). This is one of the degrees for which Galois makes an exception; the example of degree \(8\) is the simpler one.
+\end{itemize}
+
+\bigskip\hrule\smallskip
+{\small The project dedicates these notes to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}. The edition is at \href{https://github.com/KokunoYumeto/evariste-galois-en}{github.com/KokunoYumeto/evariste-galois-en} and \href{https://github.com/KokunoYumeto/evariste-galois-fr}{evariste-galois-fr}. Corrections are welcome there.\par}
+\end{document}

@@ -1,24 +1,51 @@
-page of the print	the print has	read	note
-vi	\emph{déveveloppent}	\emph{développent}	
-6	\(x=a+\dfrac{1}{-\frac1B}=a-B\); \emph{or} \(a-B\)	\(p\) for \(a\), three times	The same in 1846.
-6	\emph{compris entre} \(0\) \emph{et} \(1\)	\emph{entre} \(0\) \emph{et} \(-1\)	The same in 1846.
-8	second value of \(x\): \(3-\dfrac{1}{1+\ldots}\)	\(3-\Bigl(1+\dfrac{1}{2+\ldots}\Bigr)\)	The same in 1846. The last expansion on the page is right.
-13	\(\psi x=\sqrt[n]{\tfrac{X}{(x^n/Y)}}\)	\(\psi x=\sqrt[n]{\tfrac{Y}{(X/x^n)}}\)	The same in 1846. Only so is \(\psi x<x\) when \(\varphi x>x\).
-22	\([a(k+b^1)]^{p^r}\)	\([a(k+b')]^{p^r}\)	The same in 1846.
-28	\emph{de quelle manière que l'on transforme}	\emph{de quelque manière que}	Right in 1846.
-29	\(\infty,\ 1,\ 3,\ 5,\ 5,\ 9\)	\(\infty,\ 1,\ 3,\ 4,\ 5,\ 9\)	Right in 1846.
-29	\emph{cette équation n'est pas possible}	\emph{cette réduction n'est pas possible}	Right in 1846.
-34	\emph{en fonction rationnelle des coefficients de la proposée.}	\emph{\ldots{} de la proposée, en général par quantité rationnelle, une quantité qui s'exprime en fonction rationnelle des coefficients de la proposée.}	Left out, right in 1846: ``and in general by a rational quantity a quantity expressed as a rational function of the coefficients of the given equation.''
-35	\(\dfrac{x^n-1}{x-1}=0.\)	\(=0,\)	A comma in 1846.
-44	\(\theta_p=\theta_1,\ \theta_{p+1}=\theta_1\)	\(\theta_p=\theta,\ \theta_{p+1}=\theta_1\)	The same in 1846.
-52	\(a_0,\ a_{0,1},\ a_{0,2}\)	\(a_{0,0},\ a_{0,1},\ a_{0,2}\)	In 1846 only the point after the first index is left.
-53	\(a_{k_1,k_3,k_3,\ldots,k_\mu}\)	\(a_{k_1,k_2,k_3,\ldots,k_\mu}\)	Right in 1846.
-53	\(\psi(k)_2\)	\(\psi(k_2)\)	Right in 1846.
-54	\(a_{mk_1+nk_2}\)	\(a_{mk_1+n,\,k_2}\)	Right in 1846.
-54	\emph{Il en sera de même pour les lignes qui}	\emph{pour les lignes verticales qui}	Right in 1846.
-54	\((a_{k_2,k_3},\ \ldots)\)	\((a_{k_1,k_2},\ \ldots)\)	Right in 1846.
-55	\(a_{m_1k_1+n_1k+\alpha_1m_2k_1+n_2k_2+\alpha_2}\)	\(a_{m_1k_1+n_1k_2+\alpha_1,\,m_2k_1+n_2k_2+\alpha_2}\)	According to Tannery the manuscript and the edition of 1846 have \(n_2k_1\) for \(n_2k_2\).
-55	\emph{où les substitutions seraient toutes} \(m\) \emph{de l'ordre} \(p^2\)	\emph{toutes de l'ordre} \(p^2\)?	The same in 1846. The letter \(m\) has no sense here.
-57	\emph{en substituant} \(p\) \emph{à l'indice} \(k_2\)	?	The same in 1846. The substitutions that follow leave \(k_2\) unchanged.
-59	\((rk+s)k-m(mk+n)=0\)	\((rk+s)k-(mk+n)=0\)	The same in 1846.
-63	\emph{Introduction}: page 1	page v	
+book	page of the print	the print has	read	note
+1897	vi	\emph{déveveloppent}	\emph{développent}	
+1897	3	\(-b+\dfrac{1}{c+\ldots}\); so too with \(-c\) and \(-d\)	\(-\Bigl(b+\dfrac{1}{c+\ldots}\Bigr)\)	In 1829 and in 1846 a parenthesis opens after the minus sign, without being closed. The print of 1897 left it out, and so the signs became wrong.
+1897	4	\(x=-d+\dfrac{1}{c+\ldots}\)	\(x=-\Bigl(d+\dfrac{1}{c+\ldots}\Bigr)\)	The same.
+1897	6	\(x=a+\dfrac{1}{-\frac1B}=a-B\); \emph{or} \(a-B\)	\(p\) for \(a\), three times	The same in 1829 and 1846.
+1897	6	\emph{compris entre} \(0\) \emph{et} \(1\)	\emph{entre} \(0\) \emph{et} \(-1\)	The same in 1846, but right in 1829.
+1897	8	second value of \(x\): \(3-\dfrac{1}{1+\ldots}\)	\(3-\Bigl(1+\dfrac{1}{2+\ldots}\Bigr)\)	The same in 1829 and 1846. The last expansion on the page is right.
+1897	13	\(\psi x=\sqrt[n]{\tfrac{X}{(x^n/Y)}}\)	\(\psi x=\sqrt[n]{\tfrac{Y}{(X/x^n)}}\)	The same in 1846. Only so is \(\psi x<x\) when \(\varphi x>x\).
+1897	22	\([a(k+b^1)]^{p^r}\)	\([a(k+b')]^{p^r}\)	The same in 1846.
+1897	28	\emph{de quelle manière que l'on transforme}	\emph{de quelque manière que}	Right in 1846.
+1897	29	\(\infty,\ 1,\ 3,\ 5,\ 5,\ 9\)	\(\infty,\ 1,\ 3,\ 4,\ 5,\ 9\)	Right in 1846.
+1897	29	\emph{cette équation n'est pas possible}	\emph{cette réduction n'est pas possible}	Right in 1846.
+1897	34	\emph{en fonction rationnelle des coefficients de la proposée.}	\emph{\ldots{} de la proposée, en général par quantité rationnelle, une quantité qui s'exprime en fonction rationnelle des coefficients de la proposée.}	Left out, right in 1846: ``and in general by a rational quantity a quantity expressed as a rational function of the coefficients of the given equation.''
+1897	35	\(\dfrac{x^n-1}{x-1}=0.\)	\(=0,\)	A comma in 1846.
+1897	44	\(\theta_p=\theta_1,\ \theta_{p+1}=\theta_1\)	\(\theta_p=\theta,\ \theta_{p+1}=\theta_1\)	The same in 1846.
+1897	52	\(a_0,\ a_{0,1},\ a_{0,2}\)	\(a_{0,0},\ a_{0,1},\ a_{0,2}\)	In 1846 only the point after the first index is left.
+1897	53	\(a_{k_1,k_3,k_3,\ldots,k_\mu}\)	\(a_{k_1,k_2,k_3,\ldots,k_\mu}\)	Right in 1846.
+1897	53	\(\psi(k)_2\)	\(\psi(k_2)\)	Right in 1846.
+1897	54	\(a_{mk_1+nk_2}\)	\(a_{mk_1+n,\,k_2}\)	Right in 1846.
+1897	54	\emph{Il en sera de même pour les lignes qui}	\emph{pour les lignes verticales qui}	Right in 1846.
+1897	54	\((a_{k_2,k_3},\ \ldots)\)	\((a_{k_1,k_2},\ \ldots)\)	Right in 1846.
+1897	55	\(a_{m_1k_1+n_1k+\alpha_1m_2k_1+n_2k_2+\alpha_2}\)	\(a_{m_1k_1+n_1k_2+\alpha_1,\,m_2k_1+n_2k_2+\alpha_2}\)	According to Tannery the manuscript and the edition of 1846 have \(n_2k_1\) for \(n_2k_2\).
+1897	55	\emph{où les substitutions seraient toutes} \(m\) \emph{de l'ordre} \(p^2\)	\emph{toutes de l'ordre} \(p^2\)?	The same in 1846. The letter \(m\) has no sense here.
+1897	57	\emph{en substituant} \(p\) \emph{à l'indice} \(k_2\)	?	The same in 1846. The substitutions that follow leave \(k_2\) unchanged.
+1897	59	\((rk+s)k-m(mk+n)=0\)	\((rk+s)k-(mk+n)=0\)	The same in 1846.
+1897	63	\emph{Introduction}: page 1	page v	
+1908	11	\(f_2x_{m-2}\), last line of the table	\(f_2x_{m-1}\)	
+1908	14	\(v\) \emph{étant premier}	\(\nu\)	An italic \emph{v} in both printings.
+1908	14	\(\ldots(p^\nu-p^{\nu-1})=v\)	\(=\nu\)	The same.
+1908	15	\emph{et non} \(a_{k_1,k_1,\ldots,k_\mu}\)	\(a_{k_1,k_3,k_3,\ldots,k_\mu}\)	So the volume of 1897 has it on p.~53.
+1908	22	\emph{ont est conduit}	\emph{on est conduit}	
+1908	29	\emph{après explorations}»	\emph{après} «\emph{explorations}»	
+1908	29	\emph{qu'il y sont tombés}	\emph{qu'ils y sont tombés}	
+1908	35	\(30\times15\)	\(31\times20\)?	This is the size given for the letter to Chevalier on p.~2.
+1908	35	\emph{dont les différentielles est algébrique}	\emph{dont la différentielle est algébrique}	
+1908	45	\emph{valeur numériques}	\emph{valeur numérique}	
+1908	46	\emph{une fonction de plusieurs lettres invariables}	\emph{invariable}	
+1908	48	\emph{que l'obtient}	\emph{que l'on obtient}	
+1908	51	\emph{du groupe} \(H\) \emph{par aucune autre}	\emph{et par aucune autre}	
+1908	53	\(\equiv p^kr\)	\(\equiv pr\)?	The next congruence has \(pr\).
+1908	54	\(\nu=1\)	\(r=1\)?	The lines before give \(r=1\).
+1908	57	\emph{qui ont pour sinus, d'après}	\emph{qui ont pour sinus} \(x\) \emph{et} \(y\), \emph{d'après}	
+1908	60	\emph{déterminés}	\emph{déterminées}	
+1908	61	\(D_1\) \emph{étant ce que devient} \(D\)	\(D_n\)	\(D_1\) comes at the end of the sentence.
+1908	65	\emph{on substitue l'équation}	\emph{on substitue dans l'équation}	
+1908	65	\((m''+m\cos\theta'+m''\cos\theta)z\)	\((m''+m\cos\theta'+m'\cos\theta)z\)	Right on p.~64.
+1908	65	\emph{La quantité étant telle}	\emph{La quantité} \(s\) \emph{étant telle}	
+1908	66	\emph{telle que dans la fonction}	\emph{telle que si dans la fonction}	
+1908	66	\emph{ne variera quand on}	\emph{ne variera pas quand on}	
+1908	67	\(-A'A''-AA''AA'\)	\(-A'A''-AA''-AA'\)	
+1908	67	third term \(\dfrac{\sin^2\theta}{AA'}\)	\(\dfrac{\sin^2\theta''}{AA'}\)	
